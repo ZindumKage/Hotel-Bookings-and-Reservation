@@ -31,7 +31,6 @@ go.work.sum
 # Environment files
 /client/.env
 /server/.env
-.env
 /client/node_modules/
 /client/.next
 
@@ -56,7 +55,8 @@ Thumbs.db
 .idea/
 
 # VSCode
-.vscode/
 
 # Other editors
 *.iml
+config.bat
+node_modules
